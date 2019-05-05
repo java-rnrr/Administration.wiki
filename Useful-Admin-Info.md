@@ -1,2 +1,4 @@
 # Team Rosters
-* [Javabots 2018-2019 Team Roster](https://github.com/java-rnrr/Administration/blob/master/Javabots_Roster_122018.pdf)
+* Following are examples of Team Rosters that can be used when creating Team Rosters for the current year
+  * [Javabots 2018-2019 Team Roster](https://github.com/java-rnrr/Administration/blob/master/Javabots_Roster_122018.pdf)
+  *
